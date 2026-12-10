@@ -1,0 +1,42 @@
+// Link is http://localhost:3000/ProjectFE.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>College Registration</title>
+<link rel="stylesheet" href="ProjectFE.css">
+</head>
+<body>
+
+    <h1>College Registration System</h1>
+
+    <nav>
+        <button onclick="showSection('student')">Students</button>
+        <button onclick="showSection('faculty')">Faculty</button>
+        <button onclick="showSection('course')">Courses</button>
+    </nav>
+
+    <h2 id="sectionTitle">Students</h2>
+
+    <button onclick="openForm()">Add Record</button>
+
+    <table>
+        <thead id="tableHead"></thead>
+        <tbody id="tableBody"></tbody>
+    </table>
+
+    <div id="modal">
+        <form id="recordForm">
+            <h3 id="formTitle">Add Record</h3>
+
+            <div id="formFields"></div>
+
+            <button type="submit">Save</button>
+            <button type="button" onclick="closeForm()">Cancel</button>
+        </form>
+    </div>
+
+<script src="ProjectScript.js"></script>
+
+</body>
+</html>

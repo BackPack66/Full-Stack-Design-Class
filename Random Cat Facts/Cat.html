@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Cat Facts</title>
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+
+  <!-- My CSS -->
+  <link rel="stylesheet" href="Cat.css">
+</head>
+<body>
+
+  <main class="container">
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-8 col-lg-6">
+
+        <div class="card cat-card text-center shadow">
+          <div class="card-body p-4 p-md-5">
+
+            <h1 class="card-title mb-3">🐱 Random Cat Facts</h1>
+
+            <p class="text-muted">
+              Discover something new about cats!
+            </p>
+
+            <div id="fact" class="fact-box my-4"
+                 aria-live="polite" aria-atomic="true">
+              Click the button to get a cat fact!
+            </div>
+
+            <p id="status" class="small" role="status"></p>
+
+            <button id="factButton" class="btn btn-primary btn-lg">
+              Get a Cat Fact
+            </button>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <script src="Cat.js"></script>
+</body>
+</html>

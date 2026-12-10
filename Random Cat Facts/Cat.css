@@ -1,0 +1,50 @@
+
+body {
+  background-color: #f5eee6;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.cat-card {
+  border: none;
+  border-radius: 20px;
+  background-color: #ffffff;
+}
+
+.card-title {
+  color: #674936;
+  font-weight: bold;
+}
+
+.fact-box {
+  background-color: #fff7ed;
+  color: #49382c;
+  border-radius: 12px;
+  padding: 25px;
+  font-size: 1.2rem;
+  line-height: 1.7;
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-primary {
+  background-color: #98704f;
+  border-color: #98704f;
+}
+
+.btn-primary:hover {
+  background-color: #765438;
+  border-color: #765438;
+}
+
+.btn-primary:focus-visible {
+  outline: 3px solid #34251b;
+  outline-offset: 3px;
+}
+
+#status {
+  min-height: 1.5em;
+}
