@@ -347,6 +347,42 @@ function displayOneCourse(course) {
     `;
 }
 
+// READ: Find courses assigned to one faculty member
+async function findCoursesByFaculty() {
+    let id = document.getElementById('searchCourseFacultyID').value;
+
+    if (!id) return showMessage("Enter a faculty ID.");
+
+    try {
+        let courses = await apiRequest('/api/course/faculty/' + id);
+        let table = document.getElementById('courseTable');
+        table.innerHTML = '';
+
+        if (courses.length === 0) {
+            showMessage("No courses found for this faculty member.");
+            return;
+        }
+
+        courses.forEach(function(course) {
+            table.innerHTML += `
+                <tr>
+                    <td>${course.CourseID}</td>
+                    <td>${course.courseNumber}</td>
+                    <td>${course.courseName}</td>
+                    <td>${course.teacherFirstName} ${course.teacherLastName}</td>
+                    <td>${course.enrollmentLimit}</td>
+                    <td>
+                        <button onclick="editCourse(${course.CourseID})">Edit</button>
+                        <button class="delete-button" onclick="deleteCourse(${course.CourseID})">Delete</button>
+                    </td>
+                </tr>
+            `;
+        });
+    } catch (err) {
+        showMessage(err.message);
+    }
+}
+
 // Put a course's information into the form
 async function editCourse(id) {
     try {
